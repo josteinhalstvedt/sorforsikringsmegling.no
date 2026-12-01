@@ -9,6 +9,16 @@
       "source": "/bygg-og-anlegg",
       "destination": "/forsikringsmegler-bygg-anlegg",
       "permanent": true
+    },
+    {
+      "source": "/bransjer.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/bransjer",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
