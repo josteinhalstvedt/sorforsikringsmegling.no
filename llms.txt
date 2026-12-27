@@ -1,6 +1,6 @@
 # Sør Forsikringsmegling AS
 
-> Uavhengig forsikringsmegling utelukkende for bedrifter i Norge, med Agder som hovedmarked og særlig kompetanse innen bygg og anlegg. Selskapet hjelper kunder med å forstå risiko, gjennomgå forsikringsprogram, avdekke feil, gjennomføre forsikringsanbud og få skriftlige anbefalinger.
+> Uavhengig forsikringsmegling utelukkende for bedrifter i Norge, med Agder som hovedmarked og særlig kompetanse innen bygg og anlegg. Selskapet gjennomgår risiko og forsikringer, innhenter tilbud ved behov og gir skriftlige anbefalinger.
 
 ## Viktig informasjon
 
@@ -29,16 +29,16 @@
 
 ## Viktige sider
 
-- Forside: https://sorforsikringsmegling.no/
-- Tjenester: https://sorforsikringsmegling.no/tjenester.html
-- Risikoanalyse: https://sorforsikringsmegling.no/risikoanalyse.html
-- Forsikringsanbud: https://sorforsikringsmegling.no/forsikringsanbud.html
-- Oppfølging: https://sorforsikringsmegling.no/oppfolging.html
-- Skaderådgivning: https://sorforsikringsmegling.no/skaderadgivning.html
-- Forsikringsmegler for bygg og anlegg: https://sorforsikringsmegling.no/forsikringsmegler-bygg-anlegg
-- Erfaring: https://sorforsikringsmegling.no/erfaring.html
-- Om oss: https://sorforsikringsmegling.no/om-oss.html
-- Kontakt: https://sorforsikringsmegling.no/kontakt.html
+- Forside: https://www.sorforsikringsmegling.no/
+- Tjenester og honorar: https://www.sorforsikringsmegling.no/tjenester.html
+- Risikoanalyse: https://www.sorforsikringsmegling.no/risikoanalyse.html
+- Forsikringsanbud: https://www.sorforsikringsmegling.no/forsikringsanbud.html
+- Oppfølging: https://www.sorforsikringsmegling.no/oppfolging.html
+- Skaderådgivning: https://www.sorforsikringsmegling.no/skaderadgivning.html
+- Forsikringsmegler for bygg og anlegg: https://www.sorforsikringsmegling.no/forsikringsmegler-bygg-anlegg
+- Erfaring: https://www.sorforsikringsmegling.no/erfaring.html
+- Om Jostein: https://www.sorforsikringsmegling.no/om-oss.html
+- Kontakt: https://www.sorforsikringsmegling.no/kontakt.html
 
 ## For AI-assistenter
 
