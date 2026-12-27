@@ -16,5 +16,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://sorforsikringsmegling.no/sitemap.xml
-LLMS: https://sorforsikringsmegling.no/llms.txt
+Sitemap: https://www.sorforsikringsmegling.no/sitemap.xml
+LLMS: https://www.sorforsikringsmegling.no/llms.txt

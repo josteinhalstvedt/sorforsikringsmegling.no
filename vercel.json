@@ -19,6 +19,11 @@
       "source": "/bransjer",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/mer-enn-pris.html",
+      "destination": "/hovedforfall.html",
+      "permanent": true
     }
   ]
 }
