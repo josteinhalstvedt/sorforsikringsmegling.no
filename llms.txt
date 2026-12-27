@@ -30,11 +30,7 @@
 ## Viktige sider
 
 - Forside: https://www.sorforsikringsmegling.no/
-- Tjenester og honorar: https://www.sorforsikringsmegling.no/tjenester.html
-- Risikoanalyse: https://www.sorforsikringsmegling.no/risikoanalyse.html
-- Forsikringsanbud: https://www.sorforsikringsmegling.no/forsikringsanbud.html
-- Oppfølging: https://www.sorforsikringsmegling.no/oppfolging.html
-- Skaderådgivning: https://www.sorforsikringsmegling.no/skaderadgivning.html
+- Samlet oversikt over tjenester, bransjer og honorar: https://www.sorforsikringsmegling.no/tjenester.html
 - Forsikringsmegler for bygg og anlegg: https://www.sorforsikringsmegling.no/forsikringsmegler-bygg-anlegg
 - Erfaring: https://www.sorforsikringsmegling.no/erfaring.html
 - Om Jostein: https://www.sorforsikringsmegling.no/om-oss.html

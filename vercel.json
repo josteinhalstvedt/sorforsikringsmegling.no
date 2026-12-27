@@ -12,17 +12,117 @@
     },
     {
       "source": "/bransjer.html",
-      "destination": "/",
+      "destination": "/tjenester.html",
       "permanent": true
     },
     {
       "source": "/bransjer",
-      "destination": "/",
+      "destination": "/tjenester.html",
       "permanent": true
     },
     {
       "source": "/mer-enn-pris.html",
       "destination": "/hovedforfall.html",
+      "permanent": true
+    },
+    {
+      "source": "/risikoanalyse.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/risikoanalyse",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/forsikringsanbud.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/forsikringsanbud",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/oppfolging.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/oppfolging",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/skaderadgivning.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/skaderadgivning",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/hvorfor-forsikringsmegler.html",
+      "destination": "/hva-gjor-en-forsikringsmegler.html",
+      "permanent": true
+    },
+    {
+      "source": "/hvorfor-forsikringsmegler",
+      "destination": "/hva-gjor-en-forsikringsmegler.html",
+      "permanent": true
+    },
+    {
+      "source": "/uavhengig-radgivning.html",
+      "destination": "/hva-gjor-en-forsikringsmegler.html",
+      "permanent": true
+    },
+    {
+      "source": "/uavhengig-radgivning",
+      "destination": "/hva-gjor-en-forsikringsmegler.html",
+      "permanent": true
+    },
+    {
+      "source": "/eiendom.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/eiendom",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/handel-og-tjenesteyting.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/handel-og-tjenesteyting",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/industri.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/industri",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/transport.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/transport",
+      "destination": "/tjenester.html",
       "permanent": true
     }
   ]
