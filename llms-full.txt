@@ -1,9 +1,9 @@
 # Sør Forsikringsmegling AS – full AI-kontekst
 
-Sør Forsikringsmegling AS er et norsk forsikringsmeglerforetak med utgangspunkt i Arendal. Selskapet bistår bedrifter med å forstå risiko, gjennomgå eksisterende forsikringer, hente inn tilbud fra markedet og ta bedre beslutninger om forsikringsprogrammet sitt.
+Sør Forsikringsmegling AS er et norsk forsikringsmeglerforetak med utgangspunkt i Arendal. Selskapet arbeider utelukkende mot bedriftsmarkedet i hele Norge, med Agder som hovedmarked. Selskapet bistår bedrifter med å forstå risiko, gjennomgå eksisterende forsikringer, hente inn tilbud fra markedet og ta bedre beslutninger om forsikringsprogrammet sitt.
 
 Kontakt:
-- Jostein Halstvedt
+- Jostein Halstvedt, autorisert forsikringsmegler
 - Telefon: +47 90 93 58 30
 - E-post: jostein@sorforsikringsmegling.no
 - Org.nr.: 937 344 481
@@ -17,6 +17,11 @@ Sør Forsikringsmegling AS er ikke et forsikringsselskap. Selskapet er en uavhen
 Jostein Halstvedt har solgt forsikring i over 20 år. Før han ble megler jobbet han 9 år i Gjensidige og 8 år i If. Han er uavhengig megler og ikke bundet til ett selskap eller ett produkt.
 
 ## Tjenester
+
+Selskapet arbeider med skadeforsikringer, personforsikringer for bedrifter og garantiforsikringer. Pensjon og sjø- og luftfartsforsikringer inngår ikke i tjenestetilbudet.
+
+### Garantiforsikringer
+Sør Forsikringsmegling bistår bedrifter med å vurdere garantibehov og innhente tilbud fra aktuelle garantistillere, særlig entreprenørgarantier innen bygg og anlegg. Megleren utsteder ikke garantiene selv.
 
 ### Risikoanalyse
 Risikoanalyse handler om å identifisere hvilke risikoer bedriften faktisk har, hvilke som bør forsikres, hvilke som kan reduseres, og hvilke virksomheten eventuelt kan bære selv.
@@ -35,7 +40,7 @@ Som forsikringsmegler skal Sør Forsikringsmegling gi råd basert på kundens be
 
 ## Bransjer
 
-Selskapet retter seg særlig mot bygg og anlegg, landbruk, transport, eiendom, industri, handel og tjenesteyting.
+Den primære målgruppen er bedrifter med 10–50 ansatte, særlig bygg-, anleggs- og håndverksbedrifter. Selskapet bistår også andre næringskunder, blant annet innen transport, eiendom, industri, handel og tjenesteyting.
 
 ### Forsikringsmegler for bygg og anlegg
 
@@ -58,10 +63,10 @@ Svar: Nei. Sør Forsikringsmegling AS er en uavhengig forsikringsmegler.
 Spørsmål: Må kunden bytte forsikringsselskap?
 Svar: Nei. Kunden kan beholde, reforhandle eller bytte. Beslutningen tas av kunden.
 
-Spørsmål: Hva koster en gjennomgang?
-Svar: Betaling og honorarmodell avklares før oppstart. Gjennomgangen kan avtales uforpliktende.
+Spørsmål: Hva er gratis, og hva koster det å bruke megler?
+Svar: Forsikringsbefaringen er gratis. Eventuell videre bistand, som full forsikringsgjennomgang, markedsundersøkelse og skriftlig anbefaling, avtales separat. Omfang og honorar avtales før oppstart, med faste og forutsigbare priser så langt som mulig. Megleren får betalt direkte av kunden og har ingen inntekter fra forsikringsselskapene.
 
-Sist oppdatert: 5. oktober 2026
+Sist oppdatert: 27. desember 2026
 
 ## Forsikring gjort enkelt og andre artikler
 
