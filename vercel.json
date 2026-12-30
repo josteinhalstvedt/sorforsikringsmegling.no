@@ -22,7 +22,7 @@
     },
     {
       "source": "/mer-enn-pris.html",
-      "destination": "/hovedforfall.html",
+      "destination": "/tjenester.html",
       "permanent": true
     },
     {
@@ -123,6 +123,26 @@
     {
       "source": "/transport",
       "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/hovedforfall.html",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/hovedforfall",
+      "destination": "/tjenester.html",
+      "permanent": true
+    },
+    {
+      "source": "/ansvarsforsikring-bygg-anlegg.html",
+      "destination": "/forsikringsmegler-bygg-anlegg",
+      "permanent": true
+    },
+    {
+      "source": "/ansvarsforsikring-bygg-anlegg",
+      "destination": "/forsikringsmegler-bygg-anlegg",
       "permanent": true
     }
   ]
